@@ -1,0 +1,3 @@
+Create topics in docker kafka
+/opt/kafka/bin $ ./kafka-topics.sh  --bootstrap-server localhost:9092 --create --topic sun-topic --partitions 3 --replication-factor 1
+

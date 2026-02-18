@@ -1,0 +1,14 @@
+server:
+  port: 9192
+spring:
+  application:
+  name: kafka-consumer-application-01
+  kafka:
+    consumer:
+      bootstrap-server: localhost:9092
+      group-id: sun-config-consumer-02
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+      properties:
+        spring.json.trusted.packages: com.sun.pp.dto
+
